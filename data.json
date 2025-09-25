@@ -1,0 +1,148 @@
+{
+  "trends": [
+    {
+      "id": 1,
+      "title": "#AIRevolution",
+      "platform": "twitter",
+      "volume": 15420,
+      "growth": 45,
+      "sentiment": "positive",
+      "category": "technology",
+      "engagement_rate": 12.5,
+      "peak_hour": "14:00",
+      "related_topics": ["Machine Learning", "ChatGPT", "Automation"]
+    },
+    {
+      "id": 2,
+      "title": "#SummerVibes",
+      "platform": "instagram",
+      "volume": 8920,
+      "growth": 32,
+      "sentiment": "positive",
+      "category": "entertainment",
+      "engagement_rate": 18.7,
+      "peak_hour": "19:30",
+      "related_topics": ["Travel", "Music", "Beach"]
+    },
+    {
+      "id": 3,
+      "title": "#MarketCrash",
+      "platform": "twitter",
+      "volume": 11250,
+      "growth": -15,
+      "sentiment": "negative",
+      "category": "finance",
+      "engagement_rate": 8.3,
+      "peak_hour": "09:00",
+      "related_topics": ["Stocks", "Economy", "Investing"]
+    },
+    {
+      "id": 4,
+      "title": "#NewPhoneLaunch",
+      "platform": "youtube",
+      "volume": 7560,
+      "growth": 28,
+      "sentiment": "positive",
+      "category": "technology",
+      "engagement_rate": 14.2,
+      "peak_hour": "16:00",
+      "related_topics": ["Tech", "Gadgets", "Innovation"]
+    },
+    {
+      "id": 5,
+      "title": "#ClimateCrisis",
+      "platform": "twitter",
+      "volume": 13400,
+      "growth": 22,
+      "sentiment": "negative",
+      "category": "technology",
+      "engagement_rate": 9.8,
+      "peak_hour": "11:00",
+      "related_topics": ["Environment", "Sustainability", "Global Warming"]
+    },
+    {
+      "id": 6,
+      "title": "#MoviePremiere",
+      "platform": "instagram",
+      "volume": 6780,
+      "growth": 41,
+      "sentiment": "positive",
+      "category": "entertainment",
+      "engagement_rate": 22.1,
+      "peak_hour": "20:00",
+      "related_topics": ["Cinema", "Celebrities", "Hollywood"]
+    },
+    {
+      "id": 7,
+      "title": "#CryptoUpdate",
+      "platform": "twitter",
+      "volume": 9870,
+      "growth": -8,
+      "sentiment": "neutral",
+      "category": "finance",
+      "engagement_rate": 6.5,
+      "peak_hour": "10:30",
+      "related_topics": ["Bitcoin", "Blockchain", "Trading"]
+    },
+    {
+      "id": 8,
+      "title": "#GamingTournament",
+      "platform": "youtube",
+      "volume": 12340,
+      "growth": 67,
+      "sentiment": "positive",
+      "category": "entertainment",
+      "engagement_rate": 25.3,
+      "peak_hour": "21:00",
+      "related_topics": ["Esports", "Streaming", "Competitive"]
+    },
+    {
+      "id": 9,
+      "title": "#RemoteWork",
+      "platform": "twitter",
+      "volume": 5430,
+      "growth": 12,
+      "sentiment": "neutral",
+      "category": "technology",
+      "engagement_rate": 7.9,
+      "peak_hour": "13:00",
+      "related_topics": ["Productivity", "Digital Nomad", "WorkFromHome"]
+    },
+    {
+      "id": 10,
+      "title": "#FashionWeek",
+      "platform": "instagram",
+      "volume": 15670,
+      "growth": 38,
+      "sentiment": "positive",
+      "category": "entertainment",
+      "engagement_rate": 19.6,
+      "peak_hour": "18:00",
+      "related_topics": ["Style", "Design", "Trends"]
+    },
+    {
+      "id": 11,
+      "title": "#InflationNews",
+      "platform": "twitter",
+      "volume": 8760,
+      "growth": -12,
+      "sentiment": "negative",
+      "category": "finance",
+      "engagement_rate": 5.4,
+      "peak_hour": "08:00",
+      "related_topics": ["Economy", "Prices", "Central Banks"]
+    },
+    {
+      "id": 12,
+      "title": "#SpaceMission",
+      "platform": "youtube",
+      "volume": 13450,
+      "growth": 55,
+      "sentiment": "positive",
+      "category": "technology",
+      "engagement_rate": 16.8,
+      "peak_hour": "15:00",
+      "related_topics": ["NASA", "Exploration", "Science"]
+    }
+  ]
+}
